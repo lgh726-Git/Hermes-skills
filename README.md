@@ -9,6 +9,7 @@
 | [dream-interpretation](./dream-interpretation/) | lifestyle | 🌙 解梦：分析梦境象征意义，结合心理学（弗洛伊德/荣格）和传统文化（周公解梦）解读梦境 |
 | [zhouyi-divination](./zhouyi-divination/) | lifestyle | 🔮 周易占卜：六爻起卦、卦象解读、易经智慧。支持报数起卦、时间起卦、铜钱法 |
 | [ni-haixia-tcm](./ni-haixia-tcm/) | lifestyle | 🏥 倪海厦中医体系：经方辨证、六经传变、常用经方、针灸要穴、养生要诀 |
+| [x-obsidian](./x-obsidian/) | productivity | 🔖 X书签同步至Obsidian：把 X（Twitter）书签归档为 Obsidian 笔记，并做增量去重与索引维护 |
 
 ## 🚀 安装方法
 
